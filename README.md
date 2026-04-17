@@ -26,7 +26,8 @@ To create a dynamic and user-friendly dashboard that enables stakeholders to mon
 
 ## 📸 Dashboard Preview
 
-<img width="1862" height="772" alt="Dashboard" src="https://github.com/user-attachments/assets/309a0b36-69c4-40ed-8b53-3d900cfffbdd" />
+<img width="1822" height="742" alt="Dashboard" src="https://github.com/user-attachments/assets/6622b29f-0d72-41b0-bc6c-f947375da92c" />
+
 
 
 ## 💡 Insights
