@@ -1,2 +1,49 @@
-# MIS-Performance-Dashboard-Excel
-Interactive MIS Dashboard using Excel for SLA, CSAT, and performance tracking
+# 📊 MIS Performance Dashboard (Excel)
+
+## 🚀 Overview
+
+This project showcases an interactive MIS (Management Information System) dashboard built using Microsoft Excel. The dashboard helps track key business metrics such as SLA, CSAT, productivity, and attendance.
+
+## 🎯 Objective
+
+To create a dynamic and user-friendly dashboard that enables stakeholders to monitor performance, identify trends, and make data-driven decisions.
+
+## 🛠️ Tools Used
+
+* Microsoft Excel
+* Pivot Tables
+* Pivot Charts
+* Slicers
+* Advanced Excel Functions
+
+## 📌 Key Features
+
+* 📊 KPI Cards (SLA, CSAT, Productivity)
+* 📈 Department-wise performance analysis
+* 🧑‍💼 Employee productivity tracking (Top performers)
+* 📅 Attendance distribution insights
+* 🎛️ Interactive filters (Department, Shift)
+
+## 📸 Dashboard Preview
+
+(Add your screenshot here)
+
+## 💡 Insights
+
+* Identified performance differences across departments
+* Tracked employee productivity trends
+* Monitored SLA and customer satisfaction levels
+
+## 🔥 Learnings
+
+* Hands-on experience with MIS reporting
+* Data visualization and dashboard design
+* Building interactive Excel dashboards using slicers
+
+## 📂 Dataset
+
+The dataset used in this project is synthetic and created for learning purposes.
+
+## 🙌 Connect with Me
+
+LinkedIn: (your link)
