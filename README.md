@@ -48,4 +48,4 @@ The dataset used in this project is synthetic and created for learning purposes.
 
 ## 🙌 Connect with Me
 
-LinkedIn: (your link)
+LinkedIn: www.linkedin.com/in/nitesh-jangid
